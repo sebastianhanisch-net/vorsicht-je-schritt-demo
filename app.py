@@ -243,7 +243,7 @@ st.markdown(
 | Annahme | Was daran hängt |
 |---|---|
 | **Auswahlregel** „in jedem Feld die vorsichtigste Aktion“ | Das Ergebnis gilt für diese Regel, nicht für Verteilungs-Lernen überhaupt. Andere Regeln misst die Demo nicht. Es ist auch nicht das verschachtelte CVaR der [Zeitkonsistenz-Demo](https://sebastianhanisch-zeitkonsistenz-demo.streamlit.app/), das wäre zeitkonsistent. |
-| **Feste Welt** (Abrutschen 0,05, Sturzkosten 20) und **vier Stufen** von α | Über andere Werte sagt die Demo nichts. |
+| **Feste Welt** (Abrutschen 0,05, Sturzkosten 20) und **vier Stufen** von α | Über andere Welten sagt die Demo nichts. |
 | **Kostengrenze 250** | Längere Fahrten werden dort gesammelt. Das Rechnen mit den bisherigen Kosten ist bei Bäuerle und Ott für endlich viele Schritte oder Abzinsung bewiesen; hier ist es numerisch gerechnet. |
 | **Gedächtnis** für die beste vorsichtige Fahrt | Von den vier einstellbaren α richtet sie sich nur bei 0,05 nach den bisherigen Kosten; dazwischen, etwa bei 0,1 bis 0,2, ist das Gedächtnis ebenfalls nötig. |
 | **Lerner** | Die Zahlen gelten für diese Einstellungen (Klassen, Schrittweite, Ausprobieren). Wenige Fahrten können eine Politik liefern, die nie ankommt. |

@@ -3,7 +3,7 @@
 **[→ Demo live ausprobieren](https://sebastianhanisch-vorsicht-je-schritt-demo.streamlit.app/)**
 
 Drittes Stück der Reihe „Nicht nur der Mittelwert“ (Verteilungs-Reinforcement-Learning), eine „Konzepte“-Demo für die Website „Sebastian Hanisch – Operations Research und Machine Learning“.
-Die beiden anderen Stücke der Reihe zeigen, was in der Verteilung des Ertrags steckt und wie man sie speichert; dieses fragt, was passiert, wenn man aus ihr in jedem Feld die vorsichtigste Aktion wählt.
+Die ersten beiden Stücke der Reihe zeigen, was in der Verteilung des Ertrags steckt und wie man sie speichert; dieses fragt, was passiert, wenn man aus ihr in jedem Feld die vorsichtigste Aktion wählt. Das vierte fragt, ob sich die vorsichtige Fahrt lernen lässt.
 
 Das Vehikel ist ein Lagerroboter auf einem Raster mit 5 × 4 Feldern: unten links der Start, unten rechts das Ziel, dazwischen der Abgrund. Jeder Schritt kostet 1, ein Sturz zusätzlich 20 und beendet die Fahrt.
 Mit Wahrscheinlichkeit 0,05 rutscht der Roboter nach unten. Der Ertrag ist die Summe der Kosten mit Minuszeichen: näher an null ist besser.
@@ -79,7 +79,7 @@ vorsichtiger: −5 gegen −9, und auch im Schnitt besser (−2,5 gegen −4,5).
 
 * Das Ergebnis gilt für **diese Auswahlregel**, nicht für Verteilungs-Reinforcement-Learning allgemein. Andere Regeln (etwa eine mitgeführte Schwelle oder ein verschachteltes Maß) sind nicht gemessen.
   Die Regel ist auch **nicht** das verschachtelte CVaR der [Zeitkonsistenz-Demo](https://sebastianhanisch-zeitkonsistenz-demo.streamlit.app/); jenes wäre zeitkonsistent.
-* Welt fest (Abrutschen 0,05, Sturzkosten 20), vier Stufen von α. Über andere Werte sagt die Demo nichts.
+* Welt fest (Abrutschen 0,05, Sturzkosten 20), vier Stufen von α. Über andere Welten sagt die Demo nichts.
 * Die Kostengrenze 250 sammelt längere Fahrten. Die Sätze von Bäuerle und Ott gelten für endlich viele Schritte bzw. Abzinsung unter 1; hier wird numerisch gerechnet (Orakel: Rekursion mit Zwischenspeicher und Vollsuche auf kleinen Rastern).
 * Die Lernzahlen gelten für diese Klassen, Schrittweite und Zufallsrate. Der lernende Roboter läuft höchstens 200 Schritte je Fahrt.
 * Der gelernte Roboter kann nach wenigen Fahrten eine Politik haben, die nie ankommt; die App sagt das dann statt einer Zahl.
